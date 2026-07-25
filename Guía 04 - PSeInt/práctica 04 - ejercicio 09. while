@@ -1,0 +1,14 @@
+Algoritmo ejercicio09_while
+	Definir n, factorial Como Entero
+	Escribir "Ingrese un numero: "
+	Leer n
+	factorial=n
+	si (n==0) Entonces
+		factorial=1
+	FinSi
+	Mientras (n>1) Hacer
+		n=n-1
+		factorial=factorial*n
+	Fin Mientras
+	Escribir "Factorial: ", factorial
+FinAlgoritmo

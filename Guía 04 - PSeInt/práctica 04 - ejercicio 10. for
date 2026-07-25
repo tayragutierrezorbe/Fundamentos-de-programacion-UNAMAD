@@ -1,0 +1,15 @@
+Algoritmo ejercicio10_for
+	Definir n, i, multi, suma, producto Como Entero
+	Escribir "Ingrese la cantidad de multiplos: "
+	Leer n
+	multi=0
+	suma=0
+	producto=1
+	Para i=1 Hasta n Con Paso 1 Hacer
+		multi=multi+3
+		suma=suma+multi
+		producto=producto*multi
+	Fin Para
+	Escribir "Suma: ", suma
+	Escribir "Producto: ", producto
+FinAlgoritmo

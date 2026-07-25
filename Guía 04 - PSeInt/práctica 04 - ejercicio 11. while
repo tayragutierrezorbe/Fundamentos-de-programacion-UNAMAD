@@ -1,0 +1,13 @@
+Algoritmo ejercicio11_while
+	Definir n, dig Como Entero
+	Definir inv Como Caracter
+	Escribir "Ingrese un numero: "
+	Leer n
+	inv=""
+	Mientras (n>0) Hacer
+		dig=n mod 10
+		n=trunc(n/10)
+		inv=inv+ConvertirATexto(dig)
+	Fin Mientras
+	Escribir "El numero invertido es: ", inv
+FinAlgoritmo

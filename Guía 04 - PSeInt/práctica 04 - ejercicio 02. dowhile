@@ -1,0 +1,19 @@
+Algoritmo ejercicio02_dowhile
+	Definir num1, num2, a, b, mcd, mcm Como Entero
+	Escribir "Ingrese el primer numero: "
+	Leer num1
+	Escribir "Ingrese el segudo numero: "
+	Leer num2
+	a=num1
+	b=num2
+	Repetir
+		si (a>b) Entonces
+			a=a-b
+		SiNo
+			b=b-a
+		FinSi
+	Hasta Que (a=b)
+	mcd=a
+	mcm=trunc((num1*num2)/mcd)
+	Escribir "El minimo comun multiplo es: ", mcm
+FinAlgoritmo

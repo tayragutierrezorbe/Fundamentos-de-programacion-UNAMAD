@@ -1,0 +1,15 @@
+Algoritmo ejercicio09_dowhile
+	Definir n, factorial Como Entero
+	Escribir "Ingrese un numero: "
+	Leer n
+	Si (n>1) Entonces
+		factorial=n
+		Repetir
+			n=n-1
+			factorial=factorial*n
+		Hasta Que (n==1)
+	SiNo
+		factorial=1
+	Fin Si
+	Escribir "Factorial: ", factorial
+FinAlgoritmo

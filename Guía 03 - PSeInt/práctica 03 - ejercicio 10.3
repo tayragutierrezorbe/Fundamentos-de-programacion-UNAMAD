@@ -1,0 +1,98 @@
+Algoritmo ejercicio10
+	definir dia1, mes1, año1, dia2, mes2, año2, diferencia Como Entero
+	definir dias_2f1, num_dia1, años_bisiestos1, dias_totales1 Como Entero
+	definir dias_2f2, num_dia2, años_bisiestos2, dias_totales2 Como Entero
+	Escribir "+---PRIMERA FECHA---+"
+	Escribir "Ingrese día: "
+	Leer dia1
+	Escribir "Ingrese mes: "
+	Leer mes1
+	Escribir "Ingrese año: "
+	Leer año1
+	Escribir "+---SEGUNDA FECHA---+"
+	Escribir "Ingrese día: "
+	Leer dia2
+	Escribir "Ingrese mes: "
+	Leer mes2
+	Escribir "Ingrese año: "
+	Leer año2
+	//Para primera fecha
+	Si (año1%4=0 Y año1%100<>0) O (año1%400=0) Entonces
+		dias_2f1=29
+	SiNo
+		dias_2f1=28
+	Fin Si
+	Segun mes1 Hacer
+		1:
+			num_dia1=dia1
+		2:
+			num_dia1=31+dia1
+		3:
+			num_dia1=31+dias_2f1+dia1
+		4:
+			num_dia1=31+dias_2f1+31+dia1
+		5:
+			num_dia1=31+dias_2f1+31+30+dia1
+		6:
+			num_dia1=31+dias_2f1+31+30+31+dia1
+		7:
+			num_dia1=31+dias_2f1+31+30+31+30+dia1
+		8:
+			num_dia1=31+dias_2f1+31+30+31+30+31+dia1
+		9:
+			num_dia1=31+dias_2f1+31+30+31+30+31+31+dia1
+		10:
+			num_dia1=31+dias_2f1+31+30+31+30+31+31+30+dia1
+		11:
+			num_dia1=31+dias_2f1+31+30+31+30+31+31+30+31+dia1
+		12:
+			num_dia1=31+dias_2f1+31+30+31+30+31+31+30+31+30+dia1
+		De Otro Modo:
+			Escribir "Error en primera fecha"
+	Fin Segun
+    años_bisiestos1=TRUNC((año1-1)/4)-TRUNC((año1-1)/100)+TRUNC((año1-1)/400)
+	dias_totales1=(año1-1)*365+años_bisiestos1+num_dia1
+	//Para segunda fecha
+	Si (año2%4=0 Y año2%100<>0) O (año2%400=0) Entonces
+		dias_2f2=29
+	SiNo
+		dias_2f2=28
+	Fin Si
+	Segun mes2 Hacer
+		1:
+			num_dia2=dia2
+		2:
+			num_dia2=31+dia2
+		3:
+			num_dia2=31+dias_2f2+dia2
+		4:
+			num_dia2=31+dias_2f2+31+dia2
+		5:
+			num_dia2=31+dias_2f2+31+30+dia2
+		6:
+			num_dia2=31+dias_2f2+31+30+31+dia2
+		7:
+			num_dia2=31+dias_2f2+31+30+31+30+dia2
+		8:
+			num_dia2=31+dias_2f2+31+30+31+30+31+dia2
+		9:
+			num_dia2=31+dias_2f2+31+30+31+30+31+31+dia2
+		10:
+			num_dia2=31+dias_2f2+31+30+31+30+31+31+30+dia2
+		11:
+			num_dia2=31+dias_2f2+31+30+31+30+31+31+30+31+dia2
+		12:
+			num_dia2=31+dias_2f2+31+30+31+30+31+31+30+31+30+dia2
+		De Otro Modo:
+			Escribir "Error en segunda fecha"
+	Fin Segun
+    años_bisiestos2=TRUNC((año2-1)/4)-TRUNC((año2-1)/100)+TRUNC((año2-1)/400)
+	dias_totales2=(año2-1)*365+años_bisiestos2+num_dia2
+	//Para días transcurridos
+	Si dias_totales1>dias_totales2 Entonces
+		diferencia=dias_totales1-dias_totales2
+	SiNo
+		diferencia=dias_totales2-dias_totales1
+	Fin Si
+	Escribir "El número de días transcurridos es: ", diferencia
+FinAlgoritmo

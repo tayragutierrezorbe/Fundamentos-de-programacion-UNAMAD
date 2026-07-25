@@ -1,0 +1,17 @@
+Algoritmo ejercicio01_while
+	Definir lim_inferior, lim_superior Como Entero
+	Definir num_pares Como Entero
+	Escribir "Rango"
+	Escribir "Ingrese limite inferior: "
+	Leer lim_inferior
+	Escribir "Ingrese limite superior: "
+	Leer lim_superior
+	num_pares=0
+	Mientras (lim_inferior<=lim_superior) Hacer
+		si (lim_inferior mod 2==0) Entonces
+			num_pares=num_pares+1
+		FinSi
+		lim_inferior=lim_inferior+1
+	Fin Mientras
+	Escribir "La cantidad de números pares es de: ", num_pares
+FinAlgoritmo

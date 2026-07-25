@@ -1,0 +1,17 @@
+Algoritmo ejercicio07_while
+	Definir n, original, reversa, dig Como Entero
+	Escribir "Ingrese un número: "
+	Leer n
+	original=n
+	reversa=0
+	Mientras (n<>0) Hacer
+		dig=n mod 10
+		reversa=(reversa*10)+dig
+		n=trunc(n/10)
+	Fin Mientras
+	si (original=reversa) Entonces
+		Escribir "El numero es capicúa"
+	SiNo
+		Escribir "El numero no es capicúa"
+	FinSi
+FinAlgoritmo

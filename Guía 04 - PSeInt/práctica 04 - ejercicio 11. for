@@ -1,0 +1,16 @@
+Algoritmo ejercicio11_for
+	Definir n, dig, longitud_n Como Entero
+	Definir inv Como Caracter
+	Definir texto_n como cadena
+	Escribir "Ingrese un numero: "
+	Leer n
+	texto_n=ConvertirATexto(n)
+	longitud_n=Longitud(texto_n)
+	inv=""
+	Para i=1 Hasta longitud_n Con Paso 1 Hacer
+		dig=n mod 10
+		n=trunc(n/10)
+		inv=inv+ConvertirATexto(dig)
+	Fin Para
+	Escribir "El numero invertido es: ", inv
+FinAlgoritmo

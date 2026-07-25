@@ -1,0 +1,16 @@
+Algoritmo ejercicio08_for
+	Definir n, dig, cant_pares, longitud_n Como Entero
+	Definir texto_n como cadena
+	Escribir "Ingrese un numero: "
+	Leer n
+	texto_n=ConvertirATexto(n)
+	longitud_n=Longitud(texto_n)
+	Para i=1 Hasta longitud_n Con Paso 1 Hacer
+		dig=n mod 10
+		si (dig mod 2==0) Entonces
+			cant_pares=cant_pares+1
+		FinSi
+		n=trunc(n/10)
+	Fin Para
+	Escribir "Cantidad de digitos pares: ", cant_pares
+FinAlgoritmo

@@ -1,0 +1,17 @@
+Algoritmo ejercicio10_dowhile
+	Definir n, i, multi, suma, producto Como Entero
+	Escribir "Ingrese la cantidad de multiplos: "
+	Leer n
+	i=1
+	multi=0
+	suma=0
+	producto=1
+	Repetir
+		multi=multi+3
+		suma=suma+multi
+		producto=producto*multi
+		i=i+1
+	Hasta Que i>n
+	Escribir "Suma: ", suma
+	Escribir "Producto: ", producto
+FinAlgoritmo

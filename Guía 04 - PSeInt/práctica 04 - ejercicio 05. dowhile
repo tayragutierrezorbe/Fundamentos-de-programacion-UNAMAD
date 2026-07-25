@@ -1,0 +1,11 @@
+Algoritmo ejercicio05_dowhile
+	Definir num, cant_cifras Como Entero
+	Escribir "Ingrese un numero: "
+	Leer num
+	cant_cifras=0
+	Repetir
+		num=trunc(num/10)
+		cant_cifras=cant_cifras+1
+	Hasta Que (num=0)
+	Escribir "La cantidad de cifras es: ", cant_cifras
+FinAlgoritmo

@@ -1,0 +1,22 @@
+Algoritmo ejercicio03
+	Definir cuadrado, cubo, num Como Entero
+	Definir suma_cuadrados, suma_cubos, suma, i Como Entero
+	Escribir "Ingrese numero: "
+	Leer num
+	i=1
+	si (num>0) Entonces
+		Mientras (i<=num) Hacer
+		    cuadrado=i^2
+		    cubo=i^3
+		    suma_cuadrados=suma_cuadrados+cuadrado
+		    suma_cubos=suma_cubos+cubo
+		    suma=suma_cuadrados+suma_cubos
+		    i=i+1
+	    Fin Mientras
+	    Escribir "Suma de los cuadrados: ", suma_cuadrados
+	    Escribir "Suma de los cubos: ", suma_cubos
+	    Escribir "Suma total: ", suma
+    SiNo
+		Escribir "Error: numero no valido"
+	FinSi
+FinAlgoritmo

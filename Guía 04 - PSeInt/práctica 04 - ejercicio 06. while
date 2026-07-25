@@ -1,0 +1,12 @@
+Algoritmo ejercicio06_while
+	Definir num, cifra, suma_cifra Como Entero
+	Escribir "Ingrese un numero: "
+	Leer num
+	suma_cifra=0
+	Mientras num<>0 Hacer
+		cifra=num mod 10
+		num=trunc(num/10)
+		suma_cifra=suma_cifra+cifra
+	Fin Mientras
+	Escribir "La suma de sus cifras es: ", suma_cifra
+FinAlgoritmo
