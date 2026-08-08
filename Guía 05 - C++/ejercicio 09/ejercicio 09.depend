@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1786157854 source:c:\practicas\fundamentos-de-programacion-unamad\guía 05 - c++\ejercicio 09\main.cpp
+	<iostream>
+	<cmath>
+	<iomanip>
+
